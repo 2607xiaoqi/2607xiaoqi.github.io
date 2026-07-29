@@ -51,11 +51,9 @@
           <a href="#programs" class="nav-link">公益项目</a>
           <a href="#activities" class="nav-link">活动风采</a>
           <a href="#team" class="nav-link">创始团队</a>
+          <a href="#media" class="nav-link">媒体报道</a>
           <a href="#contact" class="nav-link">联系我们</a>
         </nav>
-        <a href="#contact" class="hidden lg:inline-block bg-sun-red hover:bg-red-700 text-white px-5 py-2 rounded-full text-sm font-medium transition-all hover:scale-105">
-          立即捐赠
-        </a>
         <button id="mobile-menu-btn" class="lg:hidden text-white p-2">
           <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
@@ -71,6 +69,7 @@
         <a href="#programs" class="mobile-link">公益项目</a>
         <a href="#activities" class="mobile-link">活动风采</a>
         <a href="#team" class="mobile-link">创始团队</a>
+        <a href="#media" class="mobile-link">媒体报道</a>
         <a href="#contact" class="mobile-link">联系我们</a>
       </div>
     </div>
@@ -419,35 +418,182 @@
       </div>
 
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 hover:bg-white/20 transition-all">
-          <div class="text-3xl mb-3">🥟</div>
-          <h4 class="text-xl font-bold mb-2">孝亲敬老饺子宴</h4>
-          <p class="text-white/80 text-sm">每年重阳节组织，温暖山区老人，弘扬敬老美德。</p>
+        <!-- 植树活动 -->
+        <div class="activity-card bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl overflow-hidden hover:bg-white/20 transition-all cursor-pointer group" onclick="openActivityModal('zhishu')">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="images/activities/zhishu/2.jpg" alt="春季植树志愿行" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2 text-xs text-sun-yellow">
+              <span>📅 2026.03.15</span>
+              <span>📍 石家庄周边</span>
+            </div>
+            <h4 class="text-xl font-bold mb-2">春季植树志愿行</h4>
+            <p class="text-white/80 text-sm">大小志愿者齐动手，为燕赵大地添新绿，播撒生态文明种子。</p>
+          </div>
         </div>
-        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 hover:bg-white/20 transition-all">
-          <div class="text-3xl mb-3">🏔️</div>
-          <h4 class="text-xl font-bold mb-2">圆山里孩子进城梦</h4>
-          <p class="text-white/80 text-sm">带山区孩子走出大山，看城市、看大学、点燃梦想。</p>
+        <!-- 周家庄饺子宴 -->
+        <div class="activity-card bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl overflow-hidden hover:bg-white/20 transition-all cursor-pointer group" onclick="openActivityModal('jiaoziyan')">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="images/activities/jiaoziyan/1.jpg" alt="周家庄孝亲敬老饺子宴" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2 text-xs text-sun-yellow">
+              <span>📅 2025.10.26</span>
+              <span>📍 正定县周家庄村</span>
+            </div>
+            <h4 class="text-xl font-bold mb-2">周家庄孝亲敬老饺子宴</h4>
+            <p class="text-white/80 text-sm">第三届九九重阳饺子宴， volunteer与老人围坐包饺子、看演出、送温暖。</p>
+          </div>
         </div>
-        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 hover:bg-white/20 transition-all">
-          <div class="text-3xl mb-3">🎓</div>
-          <h4 class="text-xl font-bold mb-2">助力寒门学子大学梦</h4>
-          <p class="text-white/80 text-sm">资助寒门学子圆大学梦，从小学到大学的长期陪伴。</p>
+        <!-- 帮扶行唐 -->
+        <div class="activity-card bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl overflow-hidden hover:bg-white/20 transition-all cursor-pointer group" onclick="openActivityModal('xingtang')">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="images/activities/xingtang/1.jpg" alt="帮扶行唐习德昭一家" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2 text-xs text-sun-yellow">
+              <span>📅 2026年</span>
+              <span>📍 行唐县</span>
+            </div>
+            <h4 class="text-xl font-bold mb-2">帮扶行唐习德昭一家</h4>
+            <p class="text-white/80 text-sm">走进行唐困难群众家中，送物资、包饺子，用实际行动传递温暖。</p>
+          </div>
         </div>
-        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 hover:bg-white/20 transition-all">
-          <div class="text-3xl mb-3">📖</div>
-          <h4 class="text-xl font-bold mb-2">暖冬助学行</h4>
-          <p class="text-white/80 text-sm">冬季为山区小学送去图书室、体育器材与温暖。</p>
+        <!-- 清明祭扫 -->
+        <div class="activity-card bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl overflow-hidden hover:bg-white/20 transition-all cursor-pointer group" onclick="openActivityModal('qingming')">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="images/activities/qingming/1.jpg" alt="清明祭扫赵将军" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2 text-xs text-sun-yellow">
+              <span>📅 2026年清明</span>
+              <span>📍 石家庄·赞皇</span>
+            </div>
+            <h4 class="text-xl font-bold mb-2">清明祭扫赵将军</h4>
+            <p class="text-white/80 text-sm">缅怀"希望将军"赵渭忠，随后走访慰问困难群众，传承大爱精神。</p>
+          </div>
         </div>
-        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 hover:bg-white/20 transition-all">
-          <div class="text-3xl mb-3">🎁</div>
-          <h4 class="text-xl font-bold mb-2">春节礼包大派送</h4>
-          <p class="text-white/80 text-sm">春节期间为困难家庭送去米面油等生活物资。</p>
+        <!-- 灵寿助学 -->
+        <div class="activity-card bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl overflow-hidden hover:bg-white/20 transition-all cursor-pointer group" onclick="openActivityModal('lingshou')">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="images/activities/lingshou/1.jpg" alt="灵寿春季温暖助学行" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2 text-xs text-sun-yellow">
+              <span>📅 2026.04.25</span>
+              <span>📍 灵寿县</span>
+            </div>
+            <h4 class="text-xl font-bold mb-2">灵寿春季温暖助学行</h4>
+            <p class="text-white/80 text-sm">走访7户困难家庭，送去米面油和助学金，为山区学子点亮希望。</p>
+          </div>
         </div>
-        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 hover:bg-white/20 transition-all">
-          <div class="text-3xl mb-3">💝</div>
-          <h4 class="text-xl font-bold mb-2">白血病患儿义卖义捐</h4>
-          <p class="text-white/80 text-sm">为白血病患儿筹集善款，组织志愿者义卖献爱心。</p>
+        <!-- 平山走访 -->
+        <div class="activity-card bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl overflow-hidden hover:bg-white/20 transition-all cursor-pointer group" onclick="openActivityModal('pingshan')">
+          <div class="aspect-[16/10] overflow-hidden">
+            <img src="images/activities/pingshan/2.jpg" alt="平山困难学生走访" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2 text-xs text-sun-yellow">
+              <span>📅 2026.04</span>
+              <span>📍 平山县</span>
+            </div>
+            <h4 class="text-xl font-bold mb-2">平山困难学生走访</h4>
+            <p class="text-white/80 text-sm">深入平山困难学生家庭，送上慰问金和学习用品，陪伴孩子成长。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 河北省活动地图 -->
+      <div class="mt-10 bg-white/10 backdrop-blur-sm border border-white/20 rounded-3xl p-8 md:p-12">
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+          <!-- 地图SVG -->
+          <div class="relative flex justify-center">
+            <svg viewBox="0 0 320 280" class="w-full max-w-sm" xmlns="http://www.w3.org/2000/svg">
+              <!-- 河北省简化轮廓 -->
+              <path d="M 55 50 Q 65 35 85 32 L 130 28 Q 160 25 190 30 L 235 38 Q 255 42 268 55 L 278 75 Q 282 95 275 115 L 268 140 Q 272 160 265 180 L 255 205 Q 240 225 215 232 L 180 240 Q 150 243 120 238 L 88 230 Q 68 220 58 200 L 48 175 Q 42 150 46 125 L 50 95 Q 52 70 55 50 Z"
+                fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.5)" stroke-width="2" stroke-dasharray="0"/>
+
+              <!-- 北京、天津位置（圆点） -->
+              <circle cx="175" cy="100" r="6" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+              <text x="175" y="92" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="9" font-family="Noto Sans SC">北京</text>
+
+              <circle cx="205" cy="115" r="5" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+              <text x="216" y="118" text-anchor="middle" fill="rgba(255,255,255,0.25)" font-size="8" font-family="Noto Sans SC">天津</text>
+
+              <!-- 石家庄（主要位置标注） - 脉冲圆圈 -->
+              <circle cx="110" cy="165" r="18" fill="none" stroke="#FCBF49" stroke-width="2" opacity="0.4">
+                <animate attributeName="r" values="14;26;14" dur="2.5s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0.6;0;0.6" dur="2.5s" repeatCount="indefinite"/>
+              </circle>
+              <circle cx="110" cy="165" r="12" fill="none" stroke="#FCBF49" stroke-width="2" opacity="0.3">
+                <animate attributeName="r" values="10;20;10" dur="2.5s" begin="0.8s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0.5;0;0.5" dur="2.5s" begin="0.8s" repeatCount="indefinite"/>
+              </circle>
+
+              <!-- 石家庄定位针 -->
+              <g transform="translate(110, 165)" class="map-pin cursor-pointer" onclick="openActivityModal('zhishu')">
+                <path d="M 0 -16 C -8 -16 -12 -10 -12 -6 C -12 0 0 10 0 10 C 0 10 12 0 12 -6 C 12 -10 8 -16 0 -16 Z" fill="#E63946" stroke="#FFF" stroke-width="1.5"/>
+                <circle cx="0" cy="-6" r="4" fill="#FFF"/>
+              </g>
+              <text x="110" y="195" text-anchor="middle" fill="#FCBF49" font-size="11" font-weight="bold" font-family="Noto Sans SC">石家庄</text>
+
+              <!-- 正定/周家庄 -->
+              <g transform="translate(150, 145)" class="map-pin cursor-pointer" onclick="openActivityModal('jiaoziyan')">
+                <path d="M 0 -12 C -6 -12 -9 -8 -9 -5 C -9 0 0 7 0 7 C 0 7 9 0 9 -5 C 9 -8 6 -12 0 -12 Z" fill="#F77F00" stroke="#FFF" stroke-width="1.2"/>
+                <circle cx="0" cy="-4" r="3" fill="#FFF"/>
+              </g>
+              <text x="150" y="130" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="9" font-family="Noto Sans SC">正定·周家庄</text>
+
+              <!-- 行唐 -->
+              <g transform="translate(110, 125)" class="map-pin cursor-pointer" onclick="openActivityModal('xingtang')">
+                <path d="M 0 -12 C -6 -12 -9 -8 -9 -5 C -9 0 0 7 0 7 C 0 7 9 0 9 -5 C 9 -8 6 -12 0 -12 Z" fill="#F77F00" stroke="#FFF" stroke-width="1.2"/>
+                <circle cx="0" cy="-4" r="3" fill="#FFF"/>
+              </g>
+              <text x="110" y="110" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="9" font-family="Noto Sans SC">行唐</text>
+
+              <!-- 灵寿 -->
+              <g transform="translate(85, 150)" class="map-pin cursor-pointer" onclick="openActivityModal('lingshou')">
+                <path d="M 0 -12 C -6 -12 -9 -8 -9 -5 C -9 0 0 7 0 7 C 0 7 9 0 9 -5 C 9 -8 6 -12 0 -12 Z" fill="#F77F00" stroke="#FFF" stroke-width="1.2"/>
+                <circle cx="0" cy="-4" r="3" fill="#FFF"/>
+              </g>
+              <text x="78" y="170" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="9" font-family="Noto Sans SC">灵寿</text>
+
+              <!-- 平山 -->
+              <g transform="translate(70, 170)" class="map-pin cursor-pointer" onclick="openActivityModal('pingshan')">
+                <path d="M 0 -12 C -6 -12 -9 -8 -9 -5 C -9 0 0 7 0 7 C 0 7 9 0 9 -5 C 9 -8 6 -12 0 -12 Z" fill="#F77F00" stroke="#FFF" stroke-width="1.2"/>
+                <circle cx="0" cy="-4" r="3" fill="#FFF"/>
+              </g>
+              <text x="62" y="190" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="9" font-family="Noto Sans SC">平山</text>
+
+              <!-- 赞皇 -->
+              <g transform="translate(100, 205)" class="map-pin cursor-pointer" onclick="openActivityModal('qingming')">
+                <path d="M 0 -12 C -6 -12 -9 -8 -9 -5 C -9 0 0 7 0 7 C 0 7 9 0 9 -5 C 9 -8 6 -12 0 -12 Z" fill="#F77F00" stroke="#FFF" stroke-width="1.2"/>
+                <circle cx="0" cy="-4" r="3" fill="#FFF"/>
+              </g>
+              <text x="100" y="225" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="9" font-family="Noto Sans SC">赞皇</text>
+
+              <!-- 省份标签 -->
+              <text x="160" y="155" text-anchor="middle" fill="rgba(255,255,255,0.15)" font-size="28" font-weight="bold" font-family="Noto Sans SC">河北</text>
+            </svg>
+          </div>
+
+          <!-- 地图说明文字 -->
+          <div class="text-white">
+            <div class="text-4xl mb-3">📍</div>
+            <h3 class="text-2xl font-bold mb-4">公益足迹遍布河北</h3>
+            <p class="text-white/80 leading-relaxed mb-4">
+              我们的公益活动以<strong class="text-sun-yellow">石家庄</strong>为中心，辐射正定、行唐、灵寿、平山、赞皇等地。点击地图上的定位针，可查看对应地点的活动详情与现场照片。
+            </p>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="map-tag cursor-pointer hover:bg-white/30 transition-colors" onclick="openActivityModal('zhishu')">📍 石家庄</span>
+              <span class="map-tag cursor-pointer hover:bg-white/30 transition-colors" onclick="openActivityModal('jiaoziyan')">📍 正定·周家庄</span>
+              <span class="map-tag cursor-pointer hover:bg-white/30 transition-colors" onclick="openActivityModal('xingtang')">📍 行唐</span>
+              <span class="map-tag cursor-pointer hover:bg-white/30 transition-colors" onclick="openActivityModal('lingshou')">📍 灵寿</span>
+              <span class="map-tag cursor-pointer hover:bg-white/30 transition-colors" onclick="openActivityModal('pingshan')">📍 平山</span>
+              <span class="map-tag cursor-pointer hover:bg-white/30 transition-colors" onclick="openActivityModal('qingming')">📍 赞皇</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -680,6 +826,103 @@
     </div>
   </section>
 
+  <!-- 媒体报道 -->
+  <section id="media" class="py-20 md:py-28 bg-sun-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <span class="inline-block px-4 py-1 bg-sun-red/10 text-sun-red rounded-full text-sm font-medium mb-4">媒体报道</span>
+        <h2 class="font-display text-4xl md:text-5xl text-sun-dark mb-4">关注我们的声音</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto text-lg">感谢各大媒体对向日葵爱心公益的关注与报道</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- 中新社 -->
+        <div class="media-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all border-l-4 border-sun-red">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="w-14 h-14 bg-sun-red/10 rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-2xl">📰</span>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-sun-dark">中国新闻社</h3>
+              <p class="text-xs text-gray-500">国家级通讯社</p>
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            中国新闻社（中新社）是中国以对外报道为主要新闻业务的国家通讯社，以中文、英文等多种语言向世界传播中国声音，多次报道向日葵爱心公益的助老助学活动。
+          </p>
+        </div>
+
+        <!-- 石家庄交通946广播 -->
+        <div class="media-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all border-l-4 border-sun-orange">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="w-14 h-14 bg-sun-orange/10 rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-2xl">📻</span>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-sun-dark">石家庄交通946广播</h3>
+              <p class="text-xs text-gray-500">FM94.6 交通广播电台</p>
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            石家庄广播电视台旗下交通广播电台，2003年开播，覆盖石家庄及周边县区，收听率长期位居前列。通过《946领先早高峰》等品牌栏目传播向日葵公益故事。
+          </p>
+        </div>
+
+        <!-- 河北电视台农民频道 -->
+        <div class="media-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all border-l-4 border-sun-yellow">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="w-14 h-14 bg-sun-yellow/10 rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-2xl">📺</span>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-sun-dark">河北电视台农民频道</h3>
+              <p class="text-xs text-gray-500">省级对农专业频道</p>
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            河北广播电视台旗下对农电视频道，2005年正式开播，全国第三个省级对农频道，以服务三农为宗旨，多次报道向日葵走进乡村的公益行动。
+          </p>
+        </div>
+
+        <!-- 网易河北 -->
+        <div class="media-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all border-l-4 border-sun-dark">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="w-14 h-14 bg-sun-dark/10 rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-2xl">🌐</span>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-sun-dark">网易河北</h3>
+              <p class="text-xs text-gray-500">地方新闻门户</p>
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            网易在河北的地方频道，聚焦本地民生、公益与社会新闻，多次发布向日葵爱心公益的助学走访、饺子宴等活动报道。
+          </p>
+        </div>
+
+        <!-- 搜狐 -->
+        <div class="media-card bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all border-l-4 border-red-400">
+          <div class="flex items-start gap-4 mb-4">
+            <div class="w-14 h-14 bg-red-50 rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-2xl">🦊</span>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-sun-dark">搜狐网</h3>
+              <p class="text-xs text-gray-500">知名综合门户</p>
+            </div>
+          </div>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            中国领先的互联网媒体平台之一，搜狐网及搜狐新闻客户端持续关注向日葵爱心公益的志愿服务动态，传递公益正能量。
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <p class="text-gray-500 text-sm">除此之外，还受到河北日报、腾讯新闻、新浪等近百家媒体的关注与报道</p>
+      </div>
+    </div>
+  </section>
+
   <!-- 活动详情浮层 -->
   <div id="activity-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm" onclick="if(event.target===this)closeActivityModal()">
     <div class="bg-white rounded-3xl shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto" id="activity-modal-content">
@@ -689,6 +932,47 @@
         </svg>
       </button>
       <div id="activity-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- 公益足迹活动详情浮层（左右分栏：左侧照片滑动，右侧文字介绍） -->
+  <div id="footprint-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm" onclick="if(event.target===this)closeFootprintModal()">
+    <div class="bg-white rounded-3xl shadow-2xl w-full max-w-5xl max-h-[92vh] overflow-hidden flex flex-col" id="footprint-modal-content">
+      <!-- 头部 -->
+      <div class="flex items-center justify-between px-6 py-4 border-b border-gray-100 bg-sun-cream">
+        <div>
+          <h3 id="footprint-modal-title" class="text-2xl font-bold text-sun-dark"></h3>
+          <p id="footprint-modal-meta" class="text-sm text-gray-500 mt-1"></p>
+        </div>
+        <button onclick="closeFootprintModal()" class="text-gray-400 hover:text-sun-red transition-colors p-2 rounded-full hover:bg-gray-100">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- 主体：左右分栏 -->
+      <div class="flex flex-col md:flex-row flex-1 overflow-hidden">
+        <!-- 左侧：照片横向滑动 -->
+        <div class="w-full md:w-3/5 bg-gray-900 flex flex-col">
+          <div id="footprint-modal-images" class="flex-1 overflow-x-auto flex snap-x snap-mandatory scroll-smooth">
+            <!-- 图片由 JS 动态插入 -->
+          </div>
+          <div class="px-4 py-3 bg-black/50 text-white text-sm flex items-center justify-between">
+            <span>👈 左右滑动查看更多照片</span>
+            <span id="footprint-image-counter">1 / 4</span>
+          </div>
+        </div>
+
+        <!-- 右侧：活动介绍 -->
+        <div class="w-full md:w-2/5 p-6 md:p-8 overflow-y-auto bg-white">
+          <div class="prose prose-sm max-w-none text-gray-700 leading-relaxed" id="footprint-modal-description"></div>
+          <div class="mt-6 pt-6 border-t border-gray-100">
+            <div class="text-sm text-gray-500 mb-2">活动地点</div>
+            <div id="footprint-modal-location" class="inline-flex items-center gap-1 bg-sun-red/10 text-sun-red px-3 py-1 rounded-full text-sm font-medium"></div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -737,6 +1021,18 @@
               <div>
                 <div class="font-bold mb-1">指导单位</div>
                 <div class="text-white/70">石家庄市志愿服务基金会</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-sun-red rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12.07 2C6.84 2 3.6 5.36 3.6 9.36c0 1.92 1.08 3.44 2.88 4.24-.36 1.32-.84 2.88-.84 2.88-.04.16.04.32.2.32.2 0 2.16-1.2 3.88-2.16.68.08 1.44.12 2.35.12 5.23 0 8.47-3.36 8.47-5.36S17.3 2 12.07 2zm-2.76 4.8c.8 0 1.44.64 1.44 1.44s-.64 1.44-1.44 1.44-1.44-.64-1.44-1.44.64-1.44 1.44-1.44zm5.52 0c.8 0 1.44.64 1.44 1.44s-.64 1.44-1.44 1.44-1.44-.64-1.44-1.44.64-1.44 1.44-1.44z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="font-bold mb-1">QQ爱心群</div>
+                <div class="text-white/70">群号：55074980</div>
+                <div class="text-white/50 text-xs mt-1">欢迎加入，一起传递温暖</div>
               </div>
             </div>
           </div>
@@ -834,6 +1130,7 @@
             <li><a href="#contact" class="hover:text-sun-yellow transition-colors">爱心资助</a></li>
             <li><a href="#contact" class="hover:text-sun-yellow transition-colors">企业合作</a></li>
             <li><a href="#contact" class="hover:text-sun-yellow transition-colors">联系我们</a></li>
+            <li class="text-white/50 text-xs mt-3">QQ爱心群：55074980</li>
           </ul>
         </div>
       </div>

@@ -411,3 +411,166 @@ function closeTeamModal() {
   document.body.style.overflow = '';
   document.querySelectorAll('.team-avatar').forEach(el => el.classList.remove('active'));
 }
+
+// ===== 公益足迹活动数据与详情浮层 =====
+const footprintData = {
+  zhishu: {
+    title: '2026春季植树志愿行',
+    date: '2026年3月15日',
+    location: '石家庄周边',
+    cover: 'images/activities/zhishu/2.jpg',
+    images: [
+      'images/activities/zhishu/1.jpg',
+      'images/activities/zhishu/2.jpg',
+      'images/activities/zhishu/3.jpg',
+      'images/activities/zhishu/4.jpg'
+    ],
+    description: `
+      <p class="mb-4"><strong>春回大地，万物复苏。</strong>2026年3月15日，河北向日葵爱心公益组织大小志愿者们齐聚石家庄周边植树基地，开展春季植树志愿行活动。</p>
+      <p class="mb-4">活动现场，孩子们身穿红色志愿者马甲，在家长和大志愿者的带领下，挥锹铲土、扶苗浇水，亲手种下一棵棵希望之树。此次活动不仅让参与者体验了劳动的乐趣，更在孩子们心中播下了绿色环保与公益奉献的种子。</p>
+      <p>"种下一棵树，收获一片绿。"向日葵希望通过植树活动，倡导更多人关注生态环境，用双手为美丽河北增添一抹新绿。</p>
+    `
+  },
+  jiaoziyan: {
+    title: '第三届周家庄孝亲敬老饺子宴',
+    date: '2025年10月26日',
+    location: '正定县周家庄村',
+    cover: 'images/activities/jiaoziyan/1.jpg',
+    images: [
+      'images/activities/jiaoziyan/1.jpg',
+      'images/activities/jiaoziyan/2.jpg',
+      'images/activities/jiaoziyan/3.jpg',
+      'images/activities/jiaoziyan/4.jpg'
+    ],
+    description: `
+      <p class="mb-4"><strong>九九重阳节，浓浓敬老情。</strong>2025年10月26日，河北向日葵爱心公益联合正定县曲阳桥镇周家庄村民委员会，共同举办"九九重阳·情暖人间"第三届周家庄孝亲敬老饺子宴。</p>
+      <p class="mb-4">活动现场，志愿者们与村中70岁以上老人围坐一起，和面、擀皮、调馅、包饺子，分工明确、配合默契。文艺表演环节中，歌曲、舞蹈、戏曲等节目轮番上演，为老人们献上了一场温馨的视听盛宴。</p>
+      <p>正定百姓医院还为村民提供义诊服务，爱心理发、体检卡等贴心关怀让老人们连连点赞。一顿热腾腾的饺子，一份真挚的陪伴，向日葵用"一餐热饭"传递孝老爱亲的传统美德。</p>
+    `
+  },
+  xingtang: {
+    title: '帮扶行唐习德昭一家',
+    date: '2026年',
+    location: '行唐县',
+    cover: 'images/activities/xingtang/1.jpg',
+    images: [
+      'images/activities/xingtang/1.jpg',
+      'images/activities/xingtang/2.jpg',
+      'images/activities/xingtang/3.jpg',
+      'images/activities/xingtang/4.jpg'
+    ],
+    description: `
+      <p class="mb-4"><strong>走进一户家，温暖一颗心。</strong>2026年，河北向日葵爱心公益志愿者来到行唐县，走访慰问习德昭一家困难群众。</p>
+      <p class="mb-4">志愿者们不仅为困难家庭送去了米面油、蔬菜等生活物资，还围在一起包饺子、唠家常，详细了解他们的生活状况和实际困难，鼓励他们坚定信心、乐观生活。</p>
+      <p>每一次走访，都是一次心与心的交流；每一份物资，都凝聚着社会各界的关爱。向日葵坚持精准帮扶，让温暖直达最需要帮助的家庭。</p>
+    `
+  },
+  qingming: {
+    title: '清明祭扫赵将军暨走访慰问困难群众',
+    date: '2026年清明',
+    location: '石家庄·赞皇',
+    cover: 'images/activities/qingming/1.jpg',
+    images: [
+      'images/activities/qingming/1.jpg',
+      'images/activities/qingming/2.jpg',
+      'images/activities/qingming/3.jpg',
+      'images/activities/qingming/4.jpg'
+    ],
+    description: `
+      <p class="mb-4"><strong>缅怀将军，传承大爱。</strong>2026年清明时节，河北向日葵爱心公益组织志愿者前往祭扫"希望将军"赵渭忠，表达对这位希望工程爱心楷模的深切缅怀与崇高敬意。</p>
+      <p class="mb-4">赵渭忠将军1993年退休后投身希望工程，20多年来全家累计捐款100多万元资助贫困学生，被亲切地称为"希望将军"。向日葵志愿者继承将军遗志，祭扫结束后走访慰问赞皇等地困难群众。</p>
+      <p>一束鲜花寄哀思，一份关爱暖人心。向日葵以实际行动延续将军的公益精神，让希望之光照亮更多需要帮助的人。</p>
+    `
+  },
+  lingshou: {
+    title: '灵寿春季温暖助学行',
+    date: '2026年4月25日',
+    location: '灵寿县',
+    cover: 'images/activities/lingshou/1.jpg',
+    images: [
+      'images/activities/lingshou/1.jpg',
+      'images/activities/lingshou/2.jpg',
+      'images/activities/lingshou/3.jpg',
+      'images/activities/lingshou/4.jpg'
+    ],
+    description: `
+      <p class="mb-4"><strong>温情送暖助学子，爱心启航圆梦想。</strong>2026年4月25日，河北向日葵爱心公益联合河北启航国际货运代理有限公司，共同前往灵寿县开展"春季温暖助学行"公益活动。</p>
+      <p class="mb-4">活动当天，大小志愿者先后走访慰问当地7户困难家庭，为每户家庭送去米面油、烤鸭蛋、麻椒鸡等爱心物资，精准帮扶困难家庭的生活与学习刚需。</p>
+      <p>志愿者董悦、刘斌等还为困难家庭送去了助学金。真挚的话语、贴心的关怀，让受助家庭倍感温暖，也鼓励孩子们勇敢面对生活、刻苦学习、乐观向上。</p>
+    `
+  },
+  pingshan: {
+    title: '平山困难学生走访',
+    date: '2026年4月',
+    location: '平山县',
+    cover: 'images/activities/pingshan/2.jpg',
+    images: [
+      'images/activities/pingshan/1.jpg',
+      'images/activities/pingshan/2.jpg',
+      'images/activities/pingshan/3.jpg',
+      'images/activities/pingshan/4.jpg'
+    ],
+    description: `
+      <p class="mb-4"><strong>大爱润童心，助学向未来。</strong>2026年4月，河北向日葵爱心公益志愿者走进平山县，对困难学生家庭开展走访慰问爱心助学活动。</p>
+      <p class="mb-4">志愿者们走进学生家中，与家长、学生亲切交流，细致了解家庭生活现状、实际困难以及孩子的学习、生活和心理情况，并送上慰问金和学习用品。</p>
+      <p>一句句关怀话语温暖人心，一份份爱心资助点亮希望。受访家庭纷纷对向日葵的暖心帮扶表示感谢，孩子们也表示会心怀感恩、刻苦学习，不负关怀与期望。</p>
+    `
+  }
+};
+
+let currentFootprintKey = null;
+
+function openActivityModal(key) {
+  const data = footprintData[key];
+  if (!data) return;
+  currentFootprintKey = key;
+
+  document.getElementById('footprint-modal-title').textContent = data.title;
+  document.getElementById('footprint-modal-meta').textContent = `${data.date} · ${data.location}`;
+  document.getElementById('footprint-modal-location').textContent = `📍 ${data.location}`;
+  document.getElementById('footprint-modal-description').innerHTML = data.description;
+
+  const imagesContainer = document.getElementById('footprint-modal-images');
+  imagesContainer.innerHTML = data.images.map((src, index) => `
+    <div class="footprint-image-slide">
+      <img src="${src}" alt="${data.title} 照片${index + 1}" loading="lazy" />
+    </div>
+  `).join('');
+
+  updateImageCounter();
+  imagesContainer.scrollLeft = 0;
+
+  document.getElementById('footprint-modal').classList.remove('hidden');
+  document.body.classList.add('modal-open');
+}
+
+function closeFootprintModal() {
+  document.getElementById('footprint-modal').classList.add('hidden');
+  document.body.classList.remove('modal-open');
+  currentFootprintKey = null;
+}
+
+function updateImageCounter() {
+  const container = document.getElementById('footprint-modal-images');
+  const slides = container.querySelectorAll('.footprint-image-slide');
+  if (slides.length === 0) return;
+
+  const slideWidth = container.clientWidth;
+  const index = Math.round(container.scrollLeft / slideWidth) + 1;
+  document.getElementById('footprint-image-counter').textContent = `${Math.min(index, slides.length)} / ${slides.length}`;
+}
+
+// 监听图片滑动，更新计数器
+const footprintImagesContainer = document.getElementById('footprint-modal-images');
+if (footprintImagesContainer) {
+  footprintImagesContainer.addEventListener('scroll', updateImageCounter, { passive: true });
+}
+
+// ESC 键关闭浮层
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    closeFootprintModal();
+    closeTeamModal();
+    closeActivityModal();
+  }
+});
