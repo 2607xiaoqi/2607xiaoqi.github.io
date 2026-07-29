@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="河北向日葵爱心公益组织 - 以助老、助残、助学为主，开展爱心公益帮扶活动的非营利性公益组织。心若向阳，必生温暖。" />
+  <meta name="keywords" content="河北向日葵,爱心公益,助老,助残,助学,志愿者,公益组织" />
+  <title>河北向日葵爱心公益组织 - 心若向阳 必生温暖</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'sun-red': '#E63946',
+            'sun-orange': '#F77F00',
+            'sun-yellow': '#FCBF49',
+            'sun-cream': '#FFF8F0',
+            'sun-dark': '#1D3557',
+            'sun-light': '#F1FAEE',
+          },
+          fontFamily: {
+            'cn': ['"Noto Sans SC"', 'system-ui', 'sans-serif'],
+            'display': ['"ZCOOL KuaiLe"', '"Noto Sans SC"', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-cn bg-sun-cream text-sun-dark antialiased">
+
+  <!-- 顶部导航 -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="#home" class="flex items-center space-x-3 group">
+          <img src="images/logo.png" alt="Logo" class="h-12 w-12 transition-transform group-hover:scale-110" />
+          <div class="hidden sm:block">
+            <div class="text-lg font-bold text-white leading-tight">河北向日葵</div>
+            <div class="text-xs text-sun-yellow">爱心公益组织</div>
+          </div>
+        </a>
+        <nav class="hidden lg:flex items-center space-x-8">
+          <a href="#home" class="nav-link">首页</a>
+          <a href="#about" class="nav-link">关于我们</a>
+          <a href="#programs" class="nav-link">公益项目</a>
+          <a href="#activities" class="nav-link">活动风采</a>
+          <a href="#team" class="nav-link">创始团队</a>
+          <a href="#contact" class="nav-link">联系我们</a>
+        </nav>
+        <a href="#contact" class="hidden lg:inline-block bg-sun-red hover:bg-red-700 text-white px-5 py-2 rounded-full text-sm font-medium transition-all hover:scale-105">
+          立即捐赠
+        </a>
+        <button id="mobile-menu-btn" class="lg:hidden text-white p-2">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <!-- 移动端菜单 -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white shadow-lg">
+      <div class="px-4 py-3 space-y-2">
+        <a href="#home" class="mobile-link">首页</a>
+        <a href="#about" class="mobile-link">关于我们</a>
+        <a href="#programs" class="mobile-link">公益项目</a>
+        <a href="#activities" class="mobile-link">活动风采</a>
+        <a href="#team" class="mobile-link">创始团队</a>
+        <a href="#contact" class="mobile-link">联系我们</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero 区域 -->
+  <section id="home" class="relative min-h-screen flex items-center overflow-hidden">
+    <!-- 背景渐变 + 装饰 -->
+    <div class="absolute inset-0 bg-gradient-to-br from-sun-red via-red-500 to-sun-orange"></div>
+    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 20% 50%, white 0%, transparent 30%), radial-gradient(circle at 80% 20%, white 0%, transparent 30%), radial-gradient(circle at 50% 80%, white 0%, transparent 30%);"></div>
+
+    <!-- 装饰向日葵 -->
+    <div class="absolute top-10 right-10 opacity-20 hidden md:block float-animation">
+      <svg width="200" height="200" viewBox="0 0 100 100">
+        <g fill="white">
+          <ellipse cx="50" cy="20" rx="8" ry="20"/>
+          <ellipse cx="50" cy="80" rx="8" ry="20"/>
+          <ellipse cx="20" cy="50" rx="20" ry="8"/>
+          <ellipse cx="80" cy="50" rx="20" ry="8"/>
+          <ellipse cx="28" cy="28" rx="8" ry="20" transform="rotate(45 28 28)"/>
+          <ellipse cx="72" cy="28" rx="8" ry="20" transform="rotate(-45 72 28)"/>
+          <ellipse cx="28" cy="72" rx="8" ry="20" transform="rotate(-45 28 72)"/>
+          <ellipse cx="72" cy="72" rx="8" ry="20" transform="rotate(45 72 72)"/>
+          <circle cx="50" cy="50" r="20"/>
+        </g>
+      </svg>
+    </div>
+    <div class="absolute bottom-20 left-10 opacity-10 hidden md:block float-animation" style="animation-delay: 2s;">
+      <svg width="150" height="150" viewBox="0 0 100 100">
+        <g fill="white">
+          <ellipse cx="50" cy="20" rx="8" ry="20"/>
+          <ellipse cx="50" cy="80" rx="8" ry="20"/>
+          <ellipse cx="20" cy="50" rx="20" ry="8"/>
+          <ellipse cx="80" cy="50" rx="20" ry="8"/>
+          <circle cx="50" cy="50" r="20"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- 温馨小贴纸泡泡 -->
+    <div class="hero-sticker" style="top: 14%; left: 6%; --float-delay: 0s; --rotate: -12deg;" data-emoji="🌻"><span class="sticker-emoji">🌻</span></div>
+    <div class="hero-sticker" style="top: 22%; right: 9%; --float-delay: 0.8s; --rotate: 10deg;" data-emoji="💛"><span class="sticker-emoji">💛</span></div>
+    <div class="hero-sticker" style="bottom: 26%; left: 10%; --float-delay: 1.5s; --rotate: 8deg;" data-emoji="🤝"><span class="sticker-emoji">🤝</span></div>
+    <div class="hero-sticker" style="bottom: 18%; right: 7%; --float-delay: 0.4s; --rotate: -7deg;" data-emoji="✨"><span class="sticker-emoji">✨</span></div>
+    <div class="hero-sticker" style="top: 50%; left: 4%; --float-delay: 2s; --rotate: 15deg;" data-emoji="🎀"><span class="sticker-emoji">🎀</span></div>
+    <div class="hero-sticker" style="top: 60%; right: 5%; --float-delay: 1.2s; --rotate: -10deg;" data-emoji="🕊️"><span class="sticker-emoji">🕊️</span></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 text-center">
+      <div class="inline-block mb-6 px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full text-white text-sm font-medium">
+        🌻 成立于2016年 · 非营利性公益组织 · 500+ 活跃志愿者
+      </div>
+      <h1 class="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-white mb-6 leading-tight">
+        心若向阳<br/>
+        <span class="text-sun-yellow">必生温暖</span>
+      </h1>
+      <p class="text-xl sm:text-2xl text-white/90 mb-4 max-w-3xl mx-auto">
+        河北向日葵爱心公益组织
+      </p>
+      <p class="text-base sm:text-lg text-white/80 mb-12 max-w-2xl mx-auto">
+        以<strong class="text-sun-yellow">助老、助残、助学</strong>为主，加以开展爱心公益帮扶活动<br/>
+        让每一份善意都如向日葵般，向阳而生，温暖人间
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#programs" class="bg-white text-sun-red hover:bg-sun-yellow hover:text-sun-dark font-bold px-8 py-4 rounded-full text-lg transition-all hover:scale-105 shadow-xl">
+          了解我们的公益项目
+        </a>
+        <a href="#contact" class="border-2 border-white text-white hover:bg-white hover:text-sun-red font-bold px-8 py-4 rounded-full text-lg transition-all">
+          一起传递温暖
+        </a>
+      </div>
+
+      <!-- 向下滚动提示 -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/80 animate-bounce">
+        <svg class="w-6 h-6 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据统计 -->
+  <section class="py-16 bg-white relative -mt-16 z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 bg-white rounded-3xl shadow-2xl p-8 md:p-12">
+        <div class="text-center" data-aos="fade-up">
+          <div class="text-4xl md:text-5xl font-bold text-sun-red counter" data-target="10">0</div>
+          <div class="text-sm md:text-base text-gray-600 mt-2">年公益坚守</div>
+        </div>
+        <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+          <div class="text-4xl md:text-5xl font-bold text-sun-orange counter" data-target="500">0</div>
+          <div class="text-sm md:text-base text-gray-600 mt-2">活跃志愿者</div>
+        </div>
+        <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="text-4xl md:text-5xl font-bold text-sun-yellow counter" data-target="100">0</div>
+          <div class="text-sm md:text-base text-gray-600 mt-2">受助学生</div>
+        </div>
+        <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+          <div class="text-4xl md:text-5xl font-bold text-sun-red counter" data-target="1000">0</div>
+          <div class="text-sm md:text-base text-gray-600 mt-2">公益活动场次</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="about" class="py-20 md:py-28 bg-sun-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <span class="inline-block px-4 py-1 bg-sun-red/10 text-sun-red rounded-full text-sm font-medium mb-4">关于我们</span>
+        <h2 class="font-display text-4xl md:text-5xl text-sun-dark mb-4">关于河北向日葵</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto text-lg">十年如一日，向阳而行，温暖人间</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+        <div>
+          <h3 class="text-3xl font-bold text-sun-dark mb-6">我们的故事</h3>
+          <div class="space-y-4 text-gray-700 leading-relaxed">
+            <p>
+              河北向日葵爱心公益联盟，前身为2016年成立的"7.19抗洪救灾小分队"。在参与抗洪救灾志愿服务后，王月芳、罗刚等一群志同道合的爱心人士决定将这份善意延续下去，正式组建向日葵爱心公益组织。
+            </p>
+            <p>
+              团队以<strong class="text-sun-red">助老、助残、助学</strong>为三大主线，并积极开展各类帮扶弱势群体的活动。现已发展为拥有<strong class="text-sun-red">近500名活跃志愿者</strong>的纯公益组织，累计开展公益活动<strong class="text-sun-red">1000余场</strong>，受到中新社、河北日报、网易、腾讯新闻、石家庄市交通946广播、河北电视台农民频道等近100家媒体的关注与报道。
+            </p>
+            <p>
+              我们是入驻<strong class="text-sun-orange">石家庄市志愿服务基金会</strong>的成员组织之一，是非营利性的纯公益民间组织。每一份善款都专款专用、精准帮扶，直达受助人手中。
+            </p>
+            <p class="text-lg font-display text-sun-red">
+              "但行好事，莫问前程" —— 这是我们的信仰，也是向日葵的精神。
+            </p>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="absolute -top-4 -left-4 w-24 h-24 bg-sun-yellow rounded-full opacity-50"></div>
+          <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-sun-red rounded-full opacity-30"></div>
+          <img src="images/sohu2018_03.jpg" alt="向日葵爱心公益志愿者大合影" class="relative rounded-2xl shadow-2xl w-full" />
+        </div>
+      </div>
+
+      <!-- 三大原则 -->
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all hover:-translate-y-2">
+          <div class="w-16 h-16 bg-sun-red/10 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-sun-red" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold mb-3 text-sun-dark">我们的使命</h3>
+          <p class="text-gray-600 leading-relaxed">用善良施以美好，以实际行动践行社会责任，让爱与温暖传递到每一个需要帮助的角落。</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all hover:-translate-y-2">
+          <div class="w-16 h-16 bg-sun-orange/10 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-sun-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold mb-3 text-sun-dark">我们的愿景</h3>
+          <p class="text-gray-600 leading-relaxed">成为河北省最具温度的公益组织，让"葵花籽"们用微小的力量汇聚成大爱无疆。</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all hover:-translate-y-2">
+          <div class="w-16 h-16 bg-sun-yellow/20 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-sun-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold mb-3 text-sun-dark">我们的价值观</h3>
+          <p class="text-gray-600 leading-relaxed">"一直善良，就会幸福"。坚持点滴铸成大爱，从身边小事做起，影响更多人参与公益。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 公益项目 -->
+  <section id="programs" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <span class="inline-block px-4 py-1 bg-sun-orange/10 text-sun-orange rounded-full text-sm font-medium mb-4">公益项目</span>
+        <h2 class="font-display text-4xl md:text-5xl text-sun-dark mb-4">三大公益方向</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto text-lg">聚焦助老、助残、助学，用爱照亮每一个角落</p>
+      </div>
+
+      <div class="space-y-20">
+        <!-- 助老 -->
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="order-2 md:order-1">
+            <div class="inline-block px-3 py-1 bg-sun-red/10 text-sun-red rounded-full text-sm font-medium mb-4">项目一</div>
+            <h3 class="text-3xl md:text-4xl font-bold text-sun-dark mb-4">孝亲敬老 · 温暖夕阳</h3>
+            <p class="text-gray-600 leading-relaxed mb-6">
+              持续开展"重阳节·孝亲敬老饺子宴"等品牌公益活动。2024年重阳节，在周家庄村和斜角头村两个会场，近700位70岁以上老人欢聚一堂，包饺子、看节目、义诊、爱心理发，共度温馨佳节。
+            </p>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-start gap-3">
+                <span class="flex-shrink-0 w-6 h-6 bg-sun-red text-white rounded-full flex items-center justify-center text-sm">✓</span>
+                <span class="text-gray-700">重阳节孝亲敬老饺子宴（年度品牌活动）</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="flex-shrink-0 w-6 h-6 bg-sun-red text-white rounded-full flex items-center justify-center text-sm">✓</span>
+                <span class="text-gray-700">走进山区慰问孤寡老人，送米面油等生活物资</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="flex-shrink-0 w-6 h-6 bg-sun-red text-white rounded-full flex items-center justify-center text-sm">✓</span>
+                <span class="text-gray-700">春节送暖物资大派送，为困难家庭送去新年礼包</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="flex-shrink-0 w-6 h-6 bg-sun-red text-white rounded-full flex items-center justify-center text-sm">✓</span>
+                <span class="text-gray-700">义诊、爱心理发等便民志愿服务</span>
+              </li>
+            </ul>
+            <a href="#contact" class="inline-flex items-center text-sun-red font-medium hover:gap-3 gap-2 transition-all">
+              参与助老项目
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+          <div class="order-1 md:order-2 relative">
+            <div class="absolute -top-4 -right-4 w-24 h-24 bg-sun-yellow rounded-full opacity-50"></div>
+            <img src="images/sohu2018_18.jpg" alt="孝亲敬老饺子宴" class="relative rounded-2xl shadow-2xl w-full" />
+            <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl p-4">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-sun-red/10 rounded-full flex items-center justify-center">
+                  <span class="text-2xl">👴</span>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold text-sun-red">200+</div>
+                  <div class="text-sm text-gray-600">户老人受助</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 助残 -->
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="relative">
+            <div class="absolute -top-4 -left-4 w-24 h-24 bg-sun-red rounded-full opacity-30"></div>
+            <img src="images/disabled_care2.jpg" alt="关爱慢天使脑瘫宝贝" class="relative rounded-2xl shadow-2xl w-full" />
+            <div class="absolute -bottom-6 -right-6 bg-white rounded-2xl shadow-xl p-4">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-sun-orange/10 rounded-full flex items-center justify-center">
+                  <span class="text-2xl">🤝</span>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold text-sun-orange">30+</div>
+                  <div class="text-sm text-gray-600">场助残活动</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="inline-block px-3 py-1 bg-sun-orange/10 text-sun-orange rounded-full text-sm font-medium mb-4">项目二</div>
+            <h3 class="text-3xl md:text-4xl font-bold text-sun-dark mb-4">扶残助残 · 共享阳光</h3>
+            <p class="text-gray-600 leading-relaxed mb-6">
+              积极响应"全国助残日"，走进正定特殊教育学校，捐赠价值6666元的教学用具，参与融合趣味运动会和特教创享集市，荣获"扶残助残先进集体"荣誉称号。2025年中秋，携手正定县残联开展爱心物资捐赠发放活动，传递节日温暖。
+            </p>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-start gap-3">
+                <span class="flex-shrink-0 w-6 h-6 bg-sun-orange text-white rounded-full flex items-center justify-center text-sm">✓</span>
+                <span class="text-gray-700">"携手同行 共享阳光"全国助残日活动</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="flex-shrink-0 w-6 h-6 bg-sun-orange text-white rounded-full flex items-center justify-center text-sm">✓</span>
+                <span class="text-gray-700">特教学校教学用具捐赠，价值6666元</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="flex-shrink-0 w-6 h-6 bg-sun-orange text-white rounded-full flex items-center justify-center text-sm">✓</span>
+                <span class="text-gray-700">融合趣味运动会与特教创享集市志愿服务</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="flex-shrink-0 w-6 h-6 bg-sun-orange text-white rounded-full flex items-center justify-center text-sm">✓</span>
+                <span class="text-gray-700">荣获"扶残助残先进集体"荣誉称号</span>
+              </li>
+            </ul>
+            <a href="#contact" class="inline-flex items-center text-sun-orange font-medium hover:gap-3 gap-2 transition-all">
+              参与助残项目
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- 助学 -->
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="order-2 md:order-1">
+            <div class="inline-block px-3 py-1 bg-sun-yellow/30 text-sun-orange rounded-full text-sm font-medium mb-4">项目三</div>
+            <h3 class="text-3xl md:text-4xl font-bold text-sun-dark mb-4">圆梦助学 · 托举希望</h3>
+            <p class="text-gray-600 leading-relaxed mb-6">
+              "圆山里孩子进城梦"、"助力寒门学子大学梦"、"暖冬助学行"等品牌项目持续开展。2024年联合河北中汇集团走进赞皇县胡家庵村、齐家庄村，为6名孤困学生送去米面油、牛奶、书包、字典等物资及助学金2000元。
+            </p>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-start gap-3">
+                <span class="flex-shrink-0 w-6 h-6 bg-sun-yellow text-sun-dark rounded-full flex items-center justify-center text-sm">✓</span>
+                <span class="text-gray-700">"圆山里孩子进城梦"城市体验活动（动物园、大学等）</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="flex-shrink-0 w-6 h-6 bg-sun-yellow text-sun-dark rounded-full flex items-center justify-center text-sm">✓</span>
+                <span class="text-gray-700">"暖冬助学行"山区小学爱心图书室与体育器材捐建</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="flex-shrink-0 w-6 h-6 bg-sun-yellow text-sun-dark rounded-full flex items-center justify-center text-sm">✓</span>
+                <span class="text-gray-700">爱心人士一对一长期资助困难学生</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="flex-shrink-0 w-6 h-6 bg-sun-yellow text-sun-dark rounded-full flex items-center justify-center text-sm">✓</span>
+                <span class="text-gray-700">志愿者入户走访核实，专款专用、精准帮扶</span>
+              </li>
+            </ul>
+            <a href="#contact" class="inline-flex items-center text-sun-orange font-medium hover:gap-3 gap-2 transition-all">
+              参与助学项目
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+          <div class="order-1 md:order-2 relative">
+            <div class="absolute -top-4 -right-4 w-24 h-24 bg-sun-orange rounded-full opacity-40"></div>
+            <img src="images/real-zoo1.jpg" alt="圆山里孩子进城梦活动" class="relative rounded-2xl shadow-2xl w-full" />
+            <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl p-4">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-sun-yellow/30 rounded-full flex items-center justify-center">
+                  <span class="text-2xl">📚</span>
+                </div>
+                <div>
+                  <div class="text-2xl font-bold text-sun-orange">100+</div>
+                  <div class="text-sm text-gray-600">名学子受助</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌活动 -->
+  <section class="py-20 md:py-28 bg-gradient-to-br from-sun-red to-sun-orange text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-0 right-0 w-96 h-96 bg-white rounded-full -translate-y-1/2 translate-x-1/2"></div>
+      <div class="absolute bottom-0 left-0 w-64 h-64 bg-white rounded-full translate-y-1/2 -translate-x-1/2"></div>
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <span class="inline-block px-4 py-1 bg-white/20 backdrop-blur-sm text-white rounded-full text-sm font-medium mb-4">品牌活动</span>
+        <h2 class="font-display text-4xl md:text-5xl mb-4">我们的公益足迹</h2>
+        <p class="text-white/80 max-w-2xl mx-auto text-lg">十年坚守，留下温暖印记</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 hover:bg-white/20 transition-all">
+          <div class="text-3xl mb-3">🥟</div>
+          <h4 class="text-xl font-bold mb-2">孝亲敬老饺子宴</h4>
+          <p class="text-white/80 text-sm">每年重阳节组织，温暖山区老人，弘扬敬老美德。</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 hover:bg-white/20 transition-all">
+          <div class="text-3xl mb-3">🏔️</div>
+          <h4 class="text-xl font-bold mb-2">圆山里孩子进城梦</h4>
+          <p class="text-white/80 text-sm">带山区孩子走出大山，看城市、看大学、点燃梦想。</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 hover:bg-white/20 transition-all">
+          <div class="text-3xl mb-3">🎓</div>
+          <h4 class="text-xl font-bold mb-2">助力寒门学子大学梦</h4>
+          <p class="text-white/80 text-sm">资助寒门学子圆大学梦，从小学到大学的长期陪伴。</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 hover:bg-white/20 transition-all">
+          <div class="text-3xl mb-3">📖</div>
+          <h4 class="text-xl font-bold mb-2">暖冬助学行</h4>
+          <p class="text-white/80 text-sm">冬季为山区小学送去图书室、体育器材与温暖。</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 hover:bg-white/20 transition-all">
+          <div class="text-3xl mb-3">🎁</div>
+          <h4 class="text-xl font-bold mb-2">春节礼包大派送</h4>
+          <p class="text-white/80 text-sm">春节期间为困难家庭送去米面油等生活物资。</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 hover:bg-white/20 transition-all">
+          <div class="text-3xl mb-3">💝</div>
+          <h4 class="text-xl font-bold mb-2">白血病患儿义卖义捐</h4>
+          <p class="text-white/80 text-sm">为白血病患儿筹集善款，组织志愿者义卖献爱心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 活动风采 -->
+  <section id="activities" class="py-20 md:py-28 bg-sun-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <span class="inline-block px-4 py-1 bg-sun-yellow/20 text-sun-orange rounded-full text-sm font-medium mb-4">活动风采</span>
+        <h2 class="font-display text-4xl md:text-5xl text-sun-dark mb-4">温暖瞬间</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto text-lg">记录每一个感动时刻</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg aspect-[4/3] cursor-pointer" onclick="showActivityDetail('student1')">
+          <img src="images/real-student1.jpg" alt="留守儿童走访慰问" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+            <div class="text-white">
+              <div class="text-sm opacity-80 mb-1">品牌活动</div>
+              <div class="text-xl font-bold">留守儿童走访慰问</div>
+            </div>
+          </div>
+        </div>
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg aspect-[4/3] cursor-pointer" onclick="showActivityDetail('student2')">
+          <img src="images/real-student2.png" alt="春节礼包大派送" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+            <div class="text-white">
+              <div class="text-sm opacity-80 mb-1">特别活动</div>
+              <div class="text-xl font-bold">春节礼包大派送</div>
+            </div>
+          </div>
+        </div>
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg aspect-[4/3] cursor-pointer" onclick="showActivityDetail('zoo1')">
+          <img src="images/real-zoo1.jpg" alt="圆山里孩子进城梦" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+            <div class="text-white">
+              <div class="text-sm opacity-80 mb-1">长期项目</div>
+              <div class="text-xl font-bold">圆山里孩子进城梦</div>
+            </div>
+          </div>
+        </div>
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg aspect-[4/3] sm:col-span-2 lg:col-span-1 cursor-pointer" onclick="showActivityDetail('zoo6')">
+          <img src="images/real-zoo6.jpg" alt="公益义卖活动现场" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+            <div class="text-white">
+              <div class="text-sm opacity-80 mb-1">团队风采</div>
+              <div class="text-xl font-bold">葵花籽志愿者们</div>
+            </div>
+          </div>
+        </div>
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg aspect-[4/3] sm:col-span-2 lg:col-span-1 cursor-pointer" onclick="showActivityDetail('zoo3')">
+          <img src="images/real-zoo3.jpg" alt="动物园快乐体验" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+            <div class="text-white">
+              <div class="text-sm opacity-80 mb-1">快乐体验</div>
+              <div class="text-xl font-bold">动物园一日游</div>
+            </div>
+          </div>
+        </div>
+        <div class="group relative overflow-hidden rounded-2xl shadow-lg aspect-[4/3] sm:col-span-2 lg:col-span-1 cursor-pointer" onclick="showActivityDetail('zoo5')">
+          <img src="images/real-zoo5.jpg" alt="志愿者与孩子" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+            <div class="text-white">
+              <div class="text-sm opacity-80 mb-1">一对一帮扶</div>
+              <div class="text-xl font-bold">志愿者爱心陪伴</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 媒体报道与口号 -->
+      <div class="grid sm:grid-cols-2 gap-6 mt-6">
+        <!-- 媒体展示卡片 -->
+        <div class="bg-gradient-to-br from-sun-red to-sun-orange text-white rounded-2xl shadow-lg p-8 flex flex-col justify-center aspect-[4/3]">
+          <div class="text-5xl mb-4">🏆</div>
+          <h4 class="text-2xl font-bold mb-3">媒体报道</h4>
+          <p class="text-white/90 mb-4">受到中新社、河北日报、石家庄市交通946广播、河北电视台农民频道等近100家媒体报道与关注。</p>
+          <div class="flex items-center gap-2 text-sm text-white/80 flex-wrap">
+            <span class="bg-white/20 px-3 py-1 rounded-full">中新社</span>
+            <span class="bg-white/20 px-3 py-1 rounded-full">河北日报</span>
+            <span class="bg-white/20 px-3 py-1 rounded-full">网易</span>
+            <span class="bg-white/20 px-3 py-1 rounded-full">腾讯新闻</span>
+            <span class="bg-white/20 px-3 py-1 rounded-full">石家庄市交通946广播</span>
+            <span class="bg-white/20 px-3 py-1 rounded-full">河北电视台农民频道</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg p-8 flex flex-col justify-center aspect-[4/3]">
+          <div class="text-5xl mb-4">🌻</div>
+          <h4 class="text-2xl font-bold text-sun-dark mb-3">品牌口号</h4>
+          <p class="text-gray-600 italic">"但行好事，莫问前程"</p>
+          <p class="text-gray-600 italic">"一直善良，就会幸福"</p>
+          <p class="text-gray-600 italic mt-2">"心若向阳，必生温暖"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创始团队 -->
+  <section id="team" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="inline-block px-4 py-1 bg-sun-red/10 text-sun-red rounded-full text-sm font-medium mb-4">创始团队</span>
+        <h2 class="font-display text-4xl md:text-5xl text-sun-dark mb-4">创始人 & 联合创始人</h2>
+        <p class="text-gray-600 max-w-2xl mx-auto text-lg">一群心怀大爱的人，撑起向日葵的脊梁</p>
+        <p class="text-sm text-gray-400 mt-3 flex items-center justify-center gap-1">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 5.137l-2.898-.777M13.414 2.586l-.586 2.914M18.863 5.137l2.898-.777"/></svg>
+          点击头像，查看详细介绍
+        </p>
+      </div>
+
+      <!-- 创始人头像列表 -->
+      <div class="text-center mb-5">
+        <h3 class="inline-block text-lg font-bold text-sun-red border-b-2 border-sun-red pb-1">创始人</h3>
+      </div>
+      <div class="flex justify-center gap-6 md:gap-10 mb-12 flex-wrap">
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="wangyuefang" onclick="showTeamDetail('wangyuefang')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-sun-red to-sun-orange rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            王
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">王月芳</h4>
+          <p class="text-xs md:text-sm text-gray-500">创始人</p>
+        </div>
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="luogang" onclick="showTeamDetail('luogang')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-red-500 to-red-700 rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            罗
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">罗 刚</h4>
+          <p class="text-xs md:text-sm text-gray-500">创始人</p>
+        </div>
+      </div>
+
+      <!-- 联合创始人头像列表 -->
+      <div class="text-center mb-5">
+        <h3 class="inline-block text-lg font-bold text-sun-orange border-b-2 border-sun-orange pb-1">联合创始人</h3>
+      </div>
+      <div class="flex justify-center gap-4 md:gap-8 mb-12 flex-wrap">
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="wangcuifang" onclick="showTeamDetail('wangcuifang')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-pink-500 to-rose-600 rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            王
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">王翠芳</h4>
+          <p class="text-xs md:text-sm text-gray-500">联合创始人</p>
+        </div>
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="xiaofei" onclick="showTeamDetail('xiaofei')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-sun-orange to-orange-600 rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            肖
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">肖 飞</h4>
+          <p class="text-xs md:text-sm text-gray-500">联合创始人</p>
+        </div>
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="hanlijun" onclick="showTeamDetail('hanlijun')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-sun-yellow to-yellow-600 rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            韩
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">韩立军</h4>
+          <p class="text-xs md:text-sm text-gray-500">联合创始人</p>
+        </div>
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="sunfuting" onclick="showTeamDetail('sunfuting')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            孙
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">孙福婷</h4>
+          <p class="text-xs md:text-sm text-gray-500">联合创始人</p>
+        </div>
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="zhangyuejing" onclick="showTeamDetail('zhangyuejing')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-teal-500 to-cyan-600 rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            张
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">张月静</h4>
+          <p class="text-xs md:text-sm text-gray-500">联合创始人</p>
+        </div>
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="chengjiasheng" onclick="showTeamDetail('chengjiasheng')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-indigo-500 to-blue-600 rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            程
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">程家生</h4>
+          <p class="text-xs md:text-sm text-gray-500">联合创始人</p>
+        </div>
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="liangshuyi" onclick="showTeamDetail('liangshuyi')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-emerald-500 to-green-600 rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            梁
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">梁叔义</h4>
+          <p class="text-xs md:text-sm text-gray-500">联合创始人</p>
+        </div>
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="huangqiongjiao" onclick="showTeamDetail('huangqiongjiao')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-rose-500 to-pink-600 rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            黄
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">黄琼娇</h4>
+          <p class="text-xs md:text-sm text-gray-500">联合创始人</p>
+        </div>
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="buxiaomin" onclick="showTeamDetail('buxiaomin')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-violet-500 to-purple-600 rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            步
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">步小敏</h4>
+          <p class="text-xs md:text-sm text-gray-500">联合创始人</p>
+        </div>
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="hanchenyu" onclick="showTeamDetail('hanchenyu')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-fuchsia-500 to-pink-600 rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            韩
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">韩宸羽</h4>
+          <p class="text-xs md:text-sm text-gray-500">联合创始人</p>
+        </div>
+        <div class="team-avatar text-center cursor-pointer transition-all" data-key="maxing" onclick="showTeamDetail('maxing')">
+          <div class="w-20 h-20 md:w-24 md:h-24 mx-auto bg-gradient-to-br from-sky-500 to-blue-600 rounded-full flex items-center justify-center text-white text-3xl font-bold shadow-lg transition-all">
+            马
+          </div>
+          <h4 class="mt-3 text-base md:text-lg font-bold text-sun-dark">马 荥</h4>
+          <p class="text-xs md:text-sm text-gray-500">联合创始人</p>
+        </div>
+      </div>
+
+      <!-- 详情浮层 -->
+      <div id="team-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm" onclick="if(event.target===this)closeTeamModal()">
+        <div class="bg-gradient-to-br from-sun-cream to-white rounded-3xl p-8 md:p-12 shadow-2xl border-2 border-sun-yellow/30 relative overflow-hidden max-w-2xl w-full" id="team-modal-content">
+          <button onclick="closeTeamModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 z-10">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+          <div class="absolute top-0 right-0 w-40 h-40 bg-sun-yellow/20 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+          <div class="relative flex flex-col md:flex-row items-center gap-8" id="team-modal-body">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 活动详情浮层 -->
+  <div id="activity-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm" onclick="if(event.target===this)closeActivityModal()">
+    <div class="bg-white rounded-3xl shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto" id="activity-modal-content">
+      <button onclick="closeActivityModal()" class="absolute top-4 right-4 text-white hover:text-gray-200 z-10 bg-black/30 rounded-full p-1">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div id="activity-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- 联系我们 -->
+  <section id="contact" class="py-20 md:py-28 bg-sun-dark text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <span class="inline-block px-4 py-1 bg-sun-yellow/20 text-sun-yellow rounded-full text-sm font-medium mb-4">联系我们</span>
+        <h2 class="font-display text-4xl md:text-5xl mb-4">期待与你相遇</h2>
+        <p class="text-white/70 max-w-2xl mx-auto text-lg">无论你是志愿者、资助人，还是企业伙伴，我们都期待你的加入</p>
+      </div>
+
+      <div class="max-w-2xl mx-auto">
+        <div>
+          <h3 class="text-2xl font-bold mb-6">联系信息</h3>
+          <div class="space-y-6">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-sun-red rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div>
+                <div class="font-bold mb-1">组织地址</div>
+                <div class="text-white/70">河北省石家庄市</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-sun-orange rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <div class="font-bold mb-1">成立时间</div>
+                <div class="text-white/70">2016年</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 bg-sun-yellow rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                </svg>
+              </div>
+              <div>
+                <div class="font-bold mb-1">指导单位</div>
+                <div class="text-white/70">石家庄市志愿服务基金会</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-12">
+            <h4 class="text-lg font-bold mb-4">微信公众号</h4>
+            <div class="bg-gradient-to-br from-sun-red/20 to-sun-orange/20 rounded-2xl p-6 border border-white/10">
+              <div class="flex items-center gap-4 mb-4">
+                <div class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center flex-shrink-0">
+                  <svg class="w-8 h-8 text-sun-red" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 01.213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.328.328 0 00.167-.054l1.903-1.114a.864.864 0 01.717-.098 10.16 10.16 0 002.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 01-1.162 1.178A1.17 1.17 0 014.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 01-1.162 1.178A1.17 1.17 0 0110.435 7.17c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 01.598.082l1.584.926a.272.272 0 00.14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177-.005-.005-.156-.609-.244-.978a.51.51 0 01-.02-.142.413.413 0 01.18-.342C23.087 18.875 24 17.219 24 15.376c0-3.378-3.27-6.116-7.302-6.516-.526-.06-1.05-.09-1.56-.002zm-3.42 3.122a.927.927 0 110 1.854.927.927 0 010-1.854zm4.51 0a.927.927 0 110 1.854.927.927 0 010-1.854z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="font-bold text-lg">向日葵爱心活动</div>
+                  <div class="text-white/70 text-sm">河北向日葵爱心公益组织官方公众号</div>
+                </div>
+              </div>
+              <p class="text-white/80 text-sm mb-3">打开微信，搜索“向日葵爱心活动”关注公众号，了解最新活动动态、志愿者招募、爱心捐赠信息。</p>
+              <div class="text-xs text-white/60 bg-black/20 rounded-lg p-3">
+                微信 → 发现 → 搜一搜 → 输入“向日葵爱心活动”
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 微信公众号入口 -->
+  <section class="py-16 bg-gradient-to-br from-sun-red to-sun-orange text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-0 right-0 w-96 h-96 bg-white rounded-full -translate-y-1/2 translate-x-1/2"></div>
+      <div class="absolute bottom-0 left-0 w-64 h-64 bg-white rounded-full translate-y-1/2 -translate-x-1/2"></div>
+    </div>
+    <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-block mb-4 px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full text-white text-sm font-medium">
+        关注官方公众号
+      </div>
+      <h2 class="font-display text-3xl md:text-4xl mb-4">微信公众号：向日葵爱心活动</h2>
+      <p class="text-white/90 text-lg mb-8 max-w-2xl mx-auto">
+        获取最新公益活动资讯、志愿者招募、爱心资助信息，与我们一起传递温暖
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-6 text-left max-w-md">
+          <div class="flex items-center gap-4">
+            <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center flex-shrink-0">
+              <svg class="w-10 h-10 text-sun-red" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 01.213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.328.328 0 00.167-.054l1.903-1.114a.864.864 0 01.717-.098 10.16 10.16 0 002.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 01-1.162 1.178A1.17 1.17 0 014.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 01-1.162 1.178A1.17 1.17 0 0110.435 7.17c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 01.598.082l1.584.926a.272.272 0 00.14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177-.005-.005-.156-.609-.244-.978a.51.51 0 01-.02-.142.413.413 0 01.18-.342C23.087 18.875 24 17.219 24 15.376c0-3.378-3.27-6.116-7.302-6.516-.526-.06-1.05-.09-1.56-.002zm-3.42 3.122a.927.927 0 110 1.854.927.927 0 010-1.854zm4.51 0a.927.927 0 110 1.854.927.927 0 010-1.854z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="text-xl font-bold">向日葵爱心活动</div>
+              <div class="text-white/80 text-sm">河北向日葵爱心公益组织官方公众号</div>
+            </div>
+          </div>
+          <div class="mt-4 pt-4 border-t border-white/20 text-sm text-white/90">
+            <p class="mb-2"><strong>关注方式：</strong>打开微信 → 发现 → 搜一搜 → 搜索“向日葵爱心活动”</p>
+            <p>或长按识别公众号二维码关注（可在公众号内查看）</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-sun-dark text-white py-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-8 mb-8">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <img src="images/logo.png" alt="Logo" class="h-12 w-12" />
+            <div>
+              <div class="text-lg font-bold">河北向日葵爱心公益组织</div>
+              <div class="text-sm text-white/60">心若向阳 · 必生温暖</div>
+            </div>
+          </div>
+          <p class="text-white/70 max-w-md leading-relaxed">
+            自2016年成立以来，我们始终以"助老、助残、助学"为三大主线，致力于帮扶弱势群体，传递温暖与希望。
+          </p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">快速导航</h4>
+          <ul class="space-y-2 text-white/70 text-sm">
+            <li><a href="#about" class="hover:text-sun-yellow transition-colors">关于我们</a></li>
+            <li><a href="#programs" class="hover:text-sun-yellow transition-colors">公益项目</a></li>
+            <li><a href="#activities" class="hover:text-sun-yellow transition-colors">活动风采</a></li>
+            <li><a href="#team" class="hover:text-sun-yellow transition-colors">创始团队</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">参与我们</h4>
+          <ul class="space-y-2 text-white/70 text-sm">
+            <li><a href="#contact" class="hover:text-sun-yellow transition-colors">成为志愿者</a></li>
+            <li><a href="#contact" class="hover:text-sun-yellow transition-colors">爱心资助</a></li>
+            <li><a href="#contact" class="hover:text-sun-yellow transition-colors">企业合作</a></li>
+            <li><a href="#contact" class="hover:text-sun-yellow transition-colors">联系我们</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-8 border-t border-white/10 text-center text-white/50 text-sm">
+        <p>© 2016-2026 河北向日葵爱心公益组织 · 非营利性公益组织 · 已入驻石家庄市志愿服务基金会</p>
+        <p class="mt-2">"但行好事，莫问前程" · "一直善良，就会幸福"</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
