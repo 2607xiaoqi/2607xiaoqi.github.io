@@ -503,6 +503,7 @@ img[loading] {
   max-height: 100%;
   object-fit: contain;
   border-radius: 0.75rem;
+  opacity: 1 !important;
 }
 
 /* ===== 模态框打开时禁止背景滚动 ===== */

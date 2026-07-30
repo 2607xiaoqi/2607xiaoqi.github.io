@@ -533,7 +533,7 @@ function openActivityModal(key) {
   const imagesContainer = document.getElementById('footprint-modal-images');
   imagesContainer.innerHTML = data.images.map((src, index) => `
     <div class="footprint-image-slide">
-      <img src="${src}" alt="${data.title} 照片${index + 1}" loading="lazy" />
+      <img src="${src}" alt="${data.title} 照片${index + 1}" />
     </div>
   `).join('');
 
